@@ -102,7 +102,7 @@ Open it directly in your browser to see a full pass/fail summary, charts, and er
 ## 🗂️ Test Documentation
 
 A full test scenario & test case matrix (covering all endpoints, positive/negative cases, and priority levels) is available here:
-📄 [`docs/TestScenario-and-TestCase.xlsx`](./docs/TestScenario-and-TestCase.xlsx) _(add this file to your repo if you want to include it)_
+📄 [`docs/TestScenario-and-TestCase.xlsx`](./docs/TestScenario-and-TestCase.xlsx) / [Test Scenario and Test Case spreadsheets](https://docs.google.com/spreadsheets/d/1k4u8CIkBIFiE-bTkfs1vXm-JE7ZzKZ7i/edit?usp=sharing&ouid=107945308943020539598&rtpof=true&sd=true)
 
 ---
 
