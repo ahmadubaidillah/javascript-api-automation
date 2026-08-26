@@ -1,0 +1,17 @@
+{
+  "spec": "test/*.test.js",
+  "timeout": 20000,
+  "reporter": "mochawesome",
+  "reporter-option": [
+    "reportDir=reports",
+    "reportFilename=api-test-report",
+    "reportTitle=Javascript API Automation for Books Management System API",
+    "reportPageTitle=API Test Report",
+    "quiet=true",
+    "overwrite=true",
+    "html=true",
+    "json=true",
+    "charts=true",
+    "code=false"
+  ]
+}

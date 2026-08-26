@@ -1,0 +1,23 @@
+{
+  "name": "javascript-api-automation",
+  "version": "1.0.0",
+  "description": "Javascript API Automation for Books Management System API (https://fakerestapi.azurewebsites.net) using Mocha, Chai, Supertest, and JSON Schema validation.",
+  "license": "ISC",
+  "author": "ubaidillah",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "mocha",
+    "test:report": "mocha --timeout 20000 --reporter mochawesome",
+    "test:authors": "mocha test/authors.test.js --timeout 20000",
+    "test:books": "mocha test/books.test.js --timeout 20000",
+    "test:coverphotos": "mocha test/coverPhotos.test.js --timeout 20000"
+  },
+  "dependencies": {
+    "chai": "^6.2.2",
+    "jsonschema": "^1.5.0",
+    "mocha": "^11.8.0",
+    "mochawesome": "^7.1.4",
+    "supertest": "^7.2.2"
+  }
+}

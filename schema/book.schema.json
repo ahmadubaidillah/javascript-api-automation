@@ -1,0 +1,15 @@
+{
+    "id":"/Book",
+    "type":"object",
+    "properties": {
+        "id": {"type":"integer"},
+    "title": {"type":["string","null"]},
+    "description": {"type":["string","null"]},
+    "pageCount": {"type":"integer"},
+    "excerpt": {"type":["string","null"]},
+    "publishDate": { "type": "string" }
+    },
+    "required": ["id", "title", "description", "pageCount", "excerpt", "publishDate"],
+    "additionalProperties": false
+
+}
