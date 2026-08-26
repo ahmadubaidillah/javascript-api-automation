@@ -121,5 +121,5 @@ A full test scenario & test case matrix (covering all endpoints, positive/negati
 **Ahmad Ubaidillah Asshidiqi**
 Junior QA Engineer
 
-- LinkedIn: _add your link here_
-- GitHub: _add your link here_
+- LinkedIn: [LinkedIn](https://id.linkedin.com/in/ahmad-ubaidillah-asshidiqi)
+- GitHub: [Github](https://github.com/ahmadubaidillah)
